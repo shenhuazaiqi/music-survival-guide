@@ -89,12 +89,8 @@ header{display:flex;align-items:center;justify-content:space-between;padding:24p
   box-shadow:2.5px 2.5px 0 rgba(190,79,72,.14);
 }
 .brand h1{font-family:var(--serif);font-size:22px;font-weight:900;letter-spacing:3px;line-height:1.2}
-.brand small{display:flex;align-items:center;gap:6px;font-family:var(--jp);font-size:9.5px;color:var(--ink-3);letter-spacing:2.5px;font-weight:500;margin-top:2px}
+.brand small{display:flex;align-items:center;gap:6px;white-space:nowrap;font-family:var(--jp);font-size:9.5px;color:var(--ink-3);letter-spacing:2.5px;font-weight:500;margin-top:2px}
 .brand small::before{content:"";width:18px;height:1px;background:var(--line)}
-.header-note{
-  font-family:var(--jp);font-size:10px;color:var(--matcha-deep);letter-spacing:1px;
-  border:1px solid #D5E2CE;border-radius:999px;padding:6px 12px;background:var(--matcha-pale);
-}
 
 /* ── hero : today ── */
 .hero{padding:16px 24px 8px;position:relative;z-index:1}
@@ -400,7 +396,6 @@ footer::before{content:"";display:block;width:1px;height:26px;background:var(--l
       </div>
       <h1>音药局<small>MUSIC PHARMACY · 音楽で生き延びる</small></h1>
     </div>
-    <div class="header-note">非营利 · 只收治情绪</div>
   </header>
 
   <!-- ═══════════ 今日处方 ═══════════ -->
